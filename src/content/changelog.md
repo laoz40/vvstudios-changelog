@@ -1,3 +1,56 @@
+<section id="release-6-0" class="changelog-release changelog-release--major">
+
+<h2>
+<span class="changelog-version">Version 6.0</span>
+<span class="changelog-subtitle">Client Revisions</span>
+</h2>
+
+<p class="changelog-date">12 December 2026</p>
+
+### Client revisions
+
+- Deliverables emails now include a **private revision link** that opens a dedicated page where clients can check each edit's status, view their remaining revision rounds, open their Google Drive folder, and review past requests without logging in.
+- Clients can now submit **timestamped revision requests** (including clip numbers for clip packs) within **two business days** of an edit being delivered. Rough Cut and Clip Volume Pack include one free revision round, while Complete Edit and Handcrafted Clips include two free rounds.
+- Clients who have used their included rounds can now purchase **extra revision rounds** for **$50 AUD** each (up to five paid rounds per edit) directly on the revision page through an embedded Stripe checkout.
+- Sessions now **complete and archive automatically** once all client revision windows close with no open requests. If a client submits a revision request on an archived session, it automatically returns to the active dashboard queue.
+
+### Per-edit delivery and editor workflow
+
+- Sessions with editing add-ons now track and deliver **each purchased edit individually**. Admins and editors can expand a session to track progress and send each video or clip pack on its own instead of sharing one status across the whole session.
+- Editors now move each edit through **Not started, Downloading, Editing, Uploading, and Sent** using a five-segment progress bar with **Next**, **Undo**, and **Deliver** controls.
+- Admins can now give individual editors **permission to send deliverables directly to clients** from the contractor menu. Approved editors can send initial deliveries and completed revisions straight to clients with optional notes, while other editors hand work off for **Admin review**.
+- Editor and admin dashboards now show **client revision counts, round progress dots, and submitted revision requests** on each edit, along with an **Awaiting feedback** status while a client's revision window is open.
+- Edit and revision deadlines now include a **due time** (5:00 pm Sydney time for initial edits and 11:59 pm Sydney time two business days later for revisions). Dashboards show deadlines in the viewer's local time zone with the Sydney time in a tooltip, and assignment emails include the Sydney due time.
+
+### Admin and editor dashboards
+
+- Both the admin and editor dashboards now include an interactive **Handbook** button that opens short reference guides with mock previews covering inbox archiving, search prefixes, edit workflows, Google Drive folders, and revisions.
+- The **Google Drive folders window** on both dashboards now shows **Raw Media, `_Assets`, and Deliverables** side by side in a three-card grid in workflow order, replacing the previous nested list.
+- The **Service column** on the admin dashboard now shows the studio setup as plain short text beside neutral add-on pills, making it easier to spot sessions without add-ons.
+- Sessions without editing add-ons now show **Uploading** as the middle deliverable status on the admin dashboard instead of an editing status.
+- The **contractor list** on the admin dashboard now loads in pages as admins scroll and filters cleanly between active and retired editors.
+- Session tables on both dashboards now **update automatically as booking times pass**, so deliverable controls appear without refreshing the page.
+
+</section>
+
+<section id="release-5-7" class="changelog-release">
+
+## Version 5.7
+
+<p class="changelog-date">5–27 November 2026</p>
+
+### Bookings
+
+- Clients can now enter **longer full names and company names** that include numbers and punctuation, such as ampersands, slashes, and apostrophes, when booking a session or package.
+- The booking summary now shows **quantities before every item name**, such as "1 x Rough Cut" and "2 x Handcrafted Clips", matching the format used for session hours.
+
+### Admin and editor dashboards
+
+- Past sessions without an assigned editor now show a red **Unassigned** badge on the admin dashboard, making them distinct from assigned jobs that are **Not Started**.
+- Notes on the admin dashboard now **expand by default** with **Show less** and **Show more** controls, and editors can open **full admin notes** or edit their own notes in a wider scrollable window with line breaks preserved.
+
+</section>
+
 <section id="release-5-6" class="changelog-release">
 
 ## Version 5.6
