@@ -1,3 +1,16 @@
+<section id="release-6-1" class="changelog-release">
+
+## Version 6.1
+
+<p class="changelog-date">15 December 2026</p>
+
+- Admins and editors can now use a shared **session messages thread** across the admin dashboard, editor dashboard, and contractor jobs list, replacing the previous separate session notes.
+- Session tables now show a **latest message preview** with the sender, time, and message count button. Opening a thread displays messages in chronological order with sender names colour-coded by role, a reply box that expands as you type, and a clear notice that **clients cannot see replies**.
+- Unread messages are now tracked **individually for each admin and editor** using yellow unread indicators and **New** badges. Messages are marked as read automatically when a thread is closed, and recipients can **mark incoming messages as unread** to follow up later.
+- Existing booking notes now appear in each session's **message history** so past context stays in one place. **Client delivery notes remain separate**, and internal session messages are never shown to clients.
+
+</section>
+
 <section id="release-6-0" class="changelog-release changelog-release--major">
 
 <h2>
